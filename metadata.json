@@ -1,0 +1,6 @@
+{
+  "name": "Future coders",
+  "description": "An interactive, easy-to-understand futuristic coding academy designed to teach programming through structured lessons, direct AI tutoring, and an advanced administrative control backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
